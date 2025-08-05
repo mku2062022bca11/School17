@@ -1,0 +1,33 @@
+# Home Page Content
+
+## Hero Section
+- Title: "Excellence in Education"
+- Subtitle: "Shaping Tomorrow's Leaders Today"
+- Secondary slides with different titles and subtypes
+- Call-to-action buttons for program exploration and virtual tours
+
+## Principal's Welcome Message
+Dr. Sunita Verma's welcome message emphasizing holistic education, individual attention, and character building alongside academic excellence.
+
+## Achievement Statistics
+- 2500+ Happy Students
+- 120+ Expert Teachers  
+- 45+ Awards Won
+- 14+ Years of Excellence
+
+## Quick Access CTA Blocks
+1. Admissions Open - Information about 2024-25 enrollment
+2. Latest Results - Academic achievements and exam results
+3. Get in Touch - Contact information and support
+
+## Recent Notices
+- Admissions Open 2024-25
+- Annual Sports Day
+- Parent-Teacher Meeting
+- Winter Break Schedule
+
+## Meet Our Stars
+Highlighting outstanding students:
+- Arya Sharma - National Science Olympiad Winner
+- Raj Patel - State Level Math Champion  
+- Priya Singh - Best Speaker Model UN

@@ -1,0 +1,37 @@
+# Admissions Page Content
+
+## Admission Journey Steps
+1. Application Form - Online application with required details
+2. Document Submission - All necessary documents for verification
+3. Assessment & Interview - Student assessment and parent interview
+4. Merit List & Selection - Results and selection announcement
+5. Fee Payment & Admission - Complete payment and secure admission
+
+## Age-wise Admission Criteria
+- Nursery (3-4 years): Informal interaction
+- LKG (4-5 years): Simple assessment
+- UKG (5-6 years): Basic assessment
+- Primary (6-11 years): Written assessment in core subjects
+- Middle (11-14 years): Comprehensive written test
+- Secondary (14-16 years): Detailed subject assessment
+- Senior (16-18 years): Stream-specific assessment
+
+## Required Documents
+- Birth Certificate
+- Previous school records (if applicable)
+- Passport size photographs
+- Address proof
+- Medical certificate
+- Character certificate (for transfers)
+
+## Scholarship Opportunities
+1. Academic Excellence - Up to 50% fee waiver
+2. Sports Scholarship - Up to 30% fee waiver  
+3. Arts & Cultural - Up to 25% fee waiver
+4. Need-based - Up to 40% fee waiver
+
+## Fee Structure (varies by class)
+- Admission Fee: ₹5,000 - ₹15,000
+- Monthly Tuition: ₹8,000 - ₹18,000
+- Development Fee: ₹2,000 - ₹8,000 annually
+- Transport Fee: ₹3,000 - ₹4,000 monthly (optional)

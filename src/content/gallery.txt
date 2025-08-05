@@ -1,0 +1,38 @@
+# Gallery Page Content
+
+## Photo Albums
+Categorized event photos with detailed descriptions:
+
+1. Science Fair - Student projects and experiments
+2. Art Day - Student artwork and exhibitions  
+3. Educational Trips - Museum visits and learning expeditions
+4. Celebrations - Cultural festivals and performances
+5. Sports Events - Athletic competitions and sports day
+6. Awards - Achievement recognition and ceremonies
+
+## Event Highlights
+- Annual Science Fair 2024
+- Art Exhibition Opening
+- Sports Day Championship
+- Cultural Festival Performance
+- Educational Trip to Museum
+- Mathematics Olympiad Winners
+
+## Video Performances
+1. Annual Day Cultural Program (15:32 duration)
+2. Science Project Presentations (22:18 duration)
+3. Music Competition Highlights (12:45 duration)
+4. Sports Day Best Moments (18:22 duration)
+
+## Student Art Gallery
+Showcasing creative works:
+- Nature's Beauty by Arya Sharma (Watercolor)
+- Dreams of Tomorrow by Raj Patel (Acrylic)
+- Unity in Diversity by Priya Singh (Oil Pastel)
+- Modern Abstract by Rohit Kumar (Mixed Media)
+
+## Award Highlights Carousel
+- National Science Olympiad Gold Medal
+- State Level Math Competition Winner
+- Best Speaker Model UN Conference
+- Inter-School Cricket Championship

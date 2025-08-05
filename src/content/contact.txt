@@ -1,0 +1,37 @@
+# Contact Page Content
+
+## Contact Information
+- Address: 123 Education Street, Knowledge City, State 560001
+- Main Office: +91 98765 43210
+- Admissions: +91 98765 43211  
+- Emergency: +91 98765 43212
+- Email: info@greenfieldscholars.edu
+
+## Working Hours
+- Monday - Friday: 8:00 AM - 4:00 PM
+- Saturday: 9:00 AM - 1:00 PM
+- Sunday: Closed
+
+## Contact Form Fields
+- Full Name (required)
+- Email Address (required)
+- Message (required)
+- Form submission with 24-hour response guarantee
+
+## Specific Inquiry Types
+1. Admissions - Enrollment and application information
+2. Career Opportunities - Teaching positions and recruitment
+3. Media & Press - Press releases and partnerships
+
+## Google Maps Integration
+Interactive map showing school location with directions and parking information.
+
+## 24/7 Virtual Assistant
+AI-powered chatbot mockup for:
+- Instant responses to common questions
+- Round-the-clock availability
+- Seamless handoff to human agents
+- Support for admissions, academics, and general inquiries
+
+## Emergency Contact Protocol
+Dedicated emergency contact number with immediate response system for urgent situations.

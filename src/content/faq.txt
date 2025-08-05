@@ -1,0 +1,80 @@
+# FAQ Page Content
+
+## Search and Filter System
+- Search functionality across all FAQ content
+- Category filters: General Info, Academics, Admissions, Facilities
+- Real-time filtering and results display
+
+## General Information FAQs
+1. **School Timings**
+   - Pre-Primary: 8:30 AM - 12:30 PM
+   - Primary: 8:00 AM - 2:00 PM  
+   - Middle & Secondary: 8:00 AM - 2:30 PM
+   - Saturday: 8:00 AM - 12:00 PM (half-day)
+
+2. **Lunch Policy**
+   - Home-packed lunches allowed
+   - School cafeteria with nutritious meals
+   - Special dietary accommodations
+   - Junk food prohibition
+
+3. **Pickup and Drop Policies**
+   - Designated zones with traffic management
+   - ID verification for authorized persons
+   - School transport with GPS tracking
+   - Emergency contact protocols
+
+4. **Uniform Policy**
+   - Regular uniform specifications
+   - Sports uniform requirements
+   - Seasonal variations and accessories
+   - Authorized vendor purchases
+
+## Academic FAQs
+5. **Online Student Portal Access**
+   - Login process with Student ID
+   - Portal features and capabilities
+   - Technical support availability
+
+6. **Test and Examination Schedule**
+   - Assessment structure and timeline
+   - Preparation support and resources
+   - Make-up exam policies
+
+7. **Attendance Tracking**
+   - Digital attendance system
+   - Minimum attendance requirements
+   - Monitoring and support measures
+
+## Facilities FAQs
+8. **Digital Student ID Card**
+   - Features and applications
+   - Application process and timeline
+   - Usage guidelines and replacement
+
+9. **Transport Routes**
+   - Available routes and coverage areas
+   - Safety features and monitoring
+   - Registration and fee structure
+
+## Admission FAQs
+10. **Required Documents**
+    - Class-wise document requirements
+    - Transfer student additional needs
+    - Verification process
+
+11. **Fee Structure and Payment**
+    - Comprehensive fee breakdown
+    - Payment methods and schedules
+    - Scholarship opportunities
+
+12. **Celebration and Event Rules**
+    - Birthday celebration guidelines
+    - Annual event participation
+    - Community service involvement
+
+## Support Contact Information
+- Phone: +91 98765 43210
+- Email: support@greenfieldscholars.edu
+- Hours: Monday-Friday 9 AM - 5 PM
+- Emergency support available 24/7

@@ -1,0 +1,31 @@
+# Academics Page Content
+
+## Academic Philosophy
+Education focused on developing the whole child through experiential learning, critical thinking, and character development. Students as active participants in their learning journey.
+
+## Curriculum Options
+1. CBSE Curriculum - National curriculum with modern teaching methods
+2. ICSE Curriculum - Comprehensive education with practical knowledge
+
+## Class Structure
+- Pre-Primary: Nursery, LKG, UKG - Play-based learning
+- Primary (I-V): Core subjects with foundational skills
+- Middle School (VI-VIII): Conceptual understanding and critical thinking
+- Secondary (IX-X): Board exam preparation
+- Senior Secondary (XI-XII): Stream specialization
+
+## Teaching Approaches
+1. Interactive Learning - Smart boards and digital content
+2. Experiential Education - Hands-on activities and experiments
+3. Personalized Attention - Small class sizes
+4. Assessment & Feedback - Continuous evaluation
+
+## Specialized Programs
+1. Coding & Programming - Python, web development, mobile apps
+2. Robotics & AI - Robot building, Arduino projects
+3. Music & Performing Arts - Classical, western music, dance
+
+## Academic Statistics
+- 15:1 Student-Teacher Ratio
+- 100% Board Pass Rate
+- A+ Grade CBSE Accredited
